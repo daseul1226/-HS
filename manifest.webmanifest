@@ -1,0 +1,15 @@
+{
+  "name": "수학의힘외대HS ERP",
+  "short_name": "HS ERP",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5ff",
+  "theme_color": "#304a9f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='18' fill='%23304a9f'/%3E%3Ctext x='64' y='76' font-size='52' text-anchor='middle' fill='%23ffcb3a' font-family='Arial'%3EHS%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
