@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#304a9f" />
+    <title>수학의힘외대HS ERP</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">운정 수학의힘외대HS</p>
+        <h1>학원 통합 ERP</h1>
+      </div>
+      <button class="primary-btn">오늘의 브리핑</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <p class="hero-label">2026 봄학기 운영 현황</p>
+          <h2>영수 통합 관리 대시보드</h2>
+          <p>
+            노션 기반 수기 운영을 종료하고, 출결·성적·상담·수납을 하나의 시스템에서 관리합니다.
+          </p>
+          <div class="hero-stats">
+            <article>
+              <strong>124</strong>
+              <span>재원생</span>
+            </article>
+            <article>
+              <strong>96.8%</strong>
+              <span>금일 출결률</span>
+            </article>
+            <article>
+              <strong>18</strong>
+              <span>상담 예약</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="module-grid" id="modules"></section>
+
+      <section class="boards">
+        <article class="board">
+          <h3>오늘 수업 타임라인</h3>
+          <ul id="timeline"></ul>
+        </article>
+
+        <article class="board">
+          <h3>학부모 커뮤니케이션</h3>
+          <ul id="notices"></ul>
+        </article>
+      </section>
+    </main>
+
+    <nav class="mobile-nav" aria-label="모바일 빠른 메뉴">
+      <button>홈</button>
+      <button>출결</button>
+      <button>성적</button>
+      <button>상담</button>
+      <button>설정</button>
+    </nav>
+
+    <script src="app.js"></script>
+  </body>
+</html>
